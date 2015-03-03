@@ -1,4 +1,4 @@
-Introduction to variation calling
+Introduction to Variation Calling
 
 Exercise: Prepare a BAM file only with the reads mapped on chromosome 18
 
