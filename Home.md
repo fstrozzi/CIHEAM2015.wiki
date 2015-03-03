@@ -1,3 +1,10 @@
+QC of NGS reads
+
+Exercise: Run FastQC to check your data
+
+Exercise: Run Trimmomatic to filter your data
+
+
 Introduction to Variation Calling
 
 Exercise: Prepare a BAM file only with the reads mapped on chromosome 18
