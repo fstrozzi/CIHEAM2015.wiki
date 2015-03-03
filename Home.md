@@ -10,5 +10,13 @@ Exercise: Run GATK HaplotypeCaller
 
 VCF Filtering
 
-R & Plot
+Exercise: Select only SNP from a VCF file
+
+Exercise: Compress and index a VCF file
+
+Exercise: Filter the VCF file according to different parameters
+
+Exercise: Run vcf-compare to get statistics on different VCF files
+
+Exercise: Plot the results of vcf-compare using R
 
