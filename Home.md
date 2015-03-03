@@ -6,7 +6,7 @@ Exercise: Run FreeBayes
 
 Exercise: Run GATK UnifiedGenotyper
 
-Exercise: Run GATK HaplotypeCaller
+Exercise: Run Samtools Variation Calling
 
 VCF Filtering
 
