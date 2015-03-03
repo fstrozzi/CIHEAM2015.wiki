@@ -1,10 +1,12 @@
 ### Introduction to variation calling
 
-### Exercise 1: Prepare a BAM file only with the reads on chromosome 18
+### Prepare the BAM file
 
-### Exercise 2: Run FreeBayes
+### Exercise: Prepare a BAM file only with the reads on chromosome 18
 
-### Exercise 3: Run GATK UnifiedGenotyper
+### Exercise: Run FreeBayes
 
-### Exercise 4: Run GATK HaplotypeCaller
+### Exercise: Run GATK UnifiedGenotyper
+
+### Exercise: Run GATK HaplotypeCaller
 
