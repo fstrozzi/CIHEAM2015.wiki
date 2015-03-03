@@ -4,7 +4,6 @@ Exercise: Run FastQC to check your data
 
 Exercise: Run Trimmomatic to filter your data
 
-
 Introduction to Variation Calling
 
 Exercise: Prepare a BAM file only with the reads mapped on chromosome 18
@@ -27,3 +26,5 @@ Exercise: Run vcf-compare to get statistics on different VCF files
 
 Exercise: Plot the results of vcf-compare using R
 
+QC of NGS reads
+===============
